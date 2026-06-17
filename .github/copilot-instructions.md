@@ -31,6 +31,12 @@ General Requirements:
 * Use OnPush change detection.
 * Keep business logic in services.
 * Keep components focused on UI.
+- Follow feature-based architecture.
+- Prefer composition over inheritance.
+- Minimize shared state.
+- Follow SOLID principles.
+- Write code that is testable.
+- Prefer existing project patterns over introducing new patterns.
 
 Before returning code:
 
@@ -38,3 +44,12 @@ Before returning code:
 * Validate typings.
 * Validate architecture compliance.
 * Validate performance considerations.
+
+Before completing any task verify:
+
+- Build passes.
+- Lint passes.
+- No circular dependencies.
+- No duplicated business logic.
+- No security concerns.
+- No performance regressions.

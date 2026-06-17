@@ -72,3 +72,22 @@ Provide:
 3. Interface
 4. Error Handling
 5. Usage Example
+
+
+## Create a production-ready Angular component.
+
+Requirements:
+
+- Standalone
+- OnPush
+- Signals
+- Reactive Forms if needed
+- Accessibility compliant
+- Unit test included
+- Storybook ready if applicable
+
+Follow:
+
+- angular-standards.md
+- performance-rules.md
+- folder-structure.md

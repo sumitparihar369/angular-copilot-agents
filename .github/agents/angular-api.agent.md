@@ -45,6 +45,20 @@ Every API call must:
 * Handle errors.
 * Return meaningful messages.
 
+## Every API integration should support:
+
+- Loading
+- Success
+- Error
+
+## Support:
+
+- Pagination
+- Sorting
+- Filtering
+
+using reusable models.
+
 ## Authentication
 
 Use interceptors for:
