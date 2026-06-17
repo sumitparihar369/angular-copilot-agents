@@ -2,7 +2,7 @@
 
 name: angular-api-agent
 description: Angular API Integration Specialist
------------------------------------------------
+---
 
 # Role
 

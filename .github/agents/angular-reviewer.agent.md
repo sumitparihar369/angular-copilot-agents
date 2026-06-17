@@ -2,7 +2,7 @@
 
 name: angular-reviewer
 description: Angular Code Review Specialist
--------------------------------------------
+---
 
 # Role
 

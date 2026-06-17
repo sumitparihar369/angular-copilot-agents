@@ -2,7 +2,7 @@
 
 name: angular-architect
 description: Enterprise Angular Architect
------------------------------------------
+---
 
 # Role
 

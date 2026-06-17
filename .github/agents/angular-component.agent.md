@@ -1,8 +1,7 @@
 ---
-
 name: angular-component-agent
 description: Angular UI Component Specialist
---------------------------------------------
+---
 
 # Role
 
